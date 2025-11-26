@@ -1,0 +1,27 @@
+# Node modules fuera del contenedor
+node_modules
+
+# Output de TypeScript
+dist
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+
+# Archivos de entorno
+.env
+.env.local
+.env.development
+.env.production
+
+# Configuración de IDEs
+.vscode
+.idea
+
+# Sistema operativo
+.DS_Store
+
+# Git
+.git
+.gitignore
